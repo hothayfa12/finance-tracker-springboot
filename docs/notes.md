@@ -26,3 +26,20 @@ Contents: Read and write permission.
 - Docker volumes preserve database data.
 - Git commits track changes throughout development.
 - Environment variables keep credentials out of source code.
+
+
+## Assignment 3 – AWS EC2 Deployment
+
+**Provider:** AWS EC2 (t3.small, Ubuntu 24.04 LTS)  
+**Application URL:** http://18.223.205.61:8081
+
+### Challenges and Solutions
+
+- **SSH timeout:** Fixed by updating the Security Group SSH rule to the current public IP.
+- **Port mismatch:** Updated Docker Compose mapping to `8081:9090` to match Spring Boot's port.
+- **Environment configuration:** Created a secure `.env` file on the server for MySQL credentials.
+
+### Result
+
+Successfully deployed Finance Tracker using Docker Compose on AWS EC2. Verified user registration, login, database connectivity, and financial transactions through the public IP.
+
